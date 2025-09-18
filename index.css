@@ -1,0 +1,64 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.upload-container {
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+}
+
+.upload-container h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.file-input {
+    margin: 20px 0;
+    display: inline-block;
+    padding: 12px 20px;
+    border: 2px dashed #4facfe;
+    border-radius: 10px;
+    background: #f0f8ff;
+    color: #555;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.file-input:hover {
+    background: #e6f2ff;
+    border-color: #00f2fe;
+    color: #222;
+}
+
+input[type="file"] {
+    display: none;
+}
+
+.btn-upload {
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: transform 0.2s ease, background 0.3s ease;
+    width: 100%;
+}
+
+.btn-upload:hover {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    transform: scale(1.05);
+}
